@@ -1,0 +1,135 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StyleHub | Fashion Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+            <h1 class="logo">StyleHub<span>.</span></h1>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#shop">Shop</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button class="cart-btn" onclick="showCart()">
+                Cart (<span id="cart-count">0</span>)
+            </button>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="tagline">NEW COLLECTION 2026</p>
+            <h2>Discover Your<br>Own Style</h2>
+            <p>
+                Upgrade your wardrobe with the latest fashion
+                trends at StyleHub.
+            </p>
+            <a href="#shop" class="shop-btn">Shop Now</a>
+        </div>
+    </section>
+
+    <!-- Shop Section -->
+    <section class="shop-section" id="shop">
+        <h2>Our Collection</h2>
+        <p class="section-description">
+            Explore our latest fashion products
+        </p>
+
+        <div class="product-container">
+
+            <!-- Product 1 -->
+            <div class="product-card">
+                <img src="images/jacket.jpg"
+                     alt="Classic Jacket">
+                <h3>Classic Jacket</h3>
+                <p class="price">₹1,499</p>
+                <button onclick="addToCart('Classic Jacket', 1499)">
+                    Add to Cart
+                </button>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="product-card">
+                <img src="images/tshirt.jpg"
+                     alt="Casual T-Shirt">
+                <h3>Casual T-Shirt</h3>
+                <p class="price">₹699</p>
+                <button onclick="addToCart('Casual T-Shirt', 699)">
+                    Add to Cart
+                </button>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="product-card">
+                <img src="images/jeans.jpg"
+                     alt="Denim Jeans">
+                <h3>Denim Jeans</h3>
+                <p class="price">₹1,199</p>
+                <button onclick="addToCart('Denim Jeans', 1199)">
+                    Add to Cart
+                </button>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="product-card">
+                <img src="images/shoes.jpg"
+                     alt="Stylish Shoes">
+                <h3>Stylish Shoes</h3>
+                <p class="price">₹1,899</p>
+                <button onclick="addToCart('Stylish Shoes', 1899)">
+                    Add to Cart
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+        <h2>About StyleHub</h2>
+        <p>
+            StyleHub is an online fashion store that brings
+            modern fashion and everyday style together.
+            Discover your favourite looks in one place.
+        </p>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: stylehub@example.com</p>
+        <p>We are here to help you!</p>
+    </section>
+
+    <!-- Cart Section -->
+    <section class="cart-section" id="cart">
+        <h2>Your Shopping Cart</h2>
+        <div id="cart-items">
+            <p>Your cart is empty.</p>
+        </div>
+        <h3>Total: ₹<span id="cart-total">0</span></h3>
+        <button onclick="checkout()">Proceed to Checkout</button>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 StyleHub. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
